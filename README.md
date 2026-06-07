@@ -1,4 +1,4 @@
-# Data Analysis Course — sdc_s5_data_analysis
+# Data Analysis Course
 
 A collection of labs and a final individual project completed as part of a university data analysis course. The course covers core data analysis techniques using Python (Jupyter Notebooks) and R.
 
